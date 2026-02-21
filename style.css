@@ -158,3 +158,69 @@ main{
     /* border: 1px solid blue; */
     padding: 104px 33px 30px 30px;
 }
+/* resume */
+.text{
+    text-align: center;
+    margin-top: 130px;
+    font-size: 35px;
+    font-weight: 700;
+    /* border: 1px solid red; */
+}
+.resume{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1206px;
+    margin: auto;
+}
+.sec1{
+    max-width: 511px;
+}
+.resume1 h3{
+    font-size: 30px;
+}
+.resume2 h3{
+    font-size: 30px;
+}
+.sec1 h2{
+    color: #474747;
+}
+.btn1{
+    border: 0px;
+    padding: 19px 36px;
+    color: white;
+    background-color: #FD6E0A;
+    border-radius: 5px;
+    font-weight: 900;
+    cursor: pointer;
+    margin: 28px 850px;
+}
+.contact-info{
+    padding: 134px 221px 130px 212px ;
+    max-width: 1600px;
+    width: 90%;
+    background-color: #FFF8F3;
+    margin: 0 auto;
+    /* border: 1px solid red; */
+    display: flex;
+    gap: 117px;
+}
+.contact-info p{
+    max-width: 562px;
+    color: #474747;
+}
+.img-icon{
+    display: flex;
+    gap: 24px;
+}
+.contact-message input{
+    width: 461px;
+    padding: 18px 30px;
+    display: block;
+    margin-bottom: 24px;
+    border: none;
+    border-radius: 5px;
+    color: #757575;
+}
+.contact-message{
+    margin-bottom: 24px;
+}
